@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Student Assignment Tracker app icon: a white checklist notebook with a graduation cap on a green background" align="right" />
+
 # Student Assignment Tracker
 
 An iOS app for college students to keep track of assignments, exams and their weekly class schedule in one place. Built with SwiftUI and SwiftData. Everything is stored on the device, so there's no account, server or network access.
@@ -46,7 +48,8 @@ StudentAssignmentTracker/
 ├── Item.swift                          Data models
 ├── ContentView.swift                   Setup, welcome, Home, assignment list and form
 ├── StudentTools.swift                  Exams, class schedule and their forms
-└── AppTheme.swift                      Color palette (not used by the views yet)
+├── AppTheme.swift                      Color palette (not used by the views yet)
+└── Assets.xcassets/                    App icon
 ```
 
 ## Running it
