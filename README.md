@@ -48,7 +48,6 @@ StudentAssignmentTracker/
 ├── Item.swift                          Data models
 ├── ContentView.swift                   Setup, welcome, Home, assignment list and form
 ├── StudentTools.swift                  Exams, class schedule and their forms
-├── AppTheme.swift                      Color palette (not used by the views yet)
 └── Assets.xcassets/                    App icon
 ```
 
@@ -75,6 +74,5 @@ All data stays on the device in SwiftData's local store. The app makes no networ
 - Unit tests for the date logic (overdue, upcoming, today's classes)
 - Due-date reminders with local notifications
 - Edit existing assignments, exams and classes
-- Apply the `AppTheme` palette, or remove it
 - Rename `Item.swift` to `Models.swift`
 - Add screenshots to this README
